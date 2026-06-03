@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Military Gear Store у Петропавлівці: тактичний одяг, рюкзаки, взуття, ліхтарі, аксесуари та самовивіз з магазину." />
+  <title>Military Gear Store | Тактичне спорядження в Петропавлівці</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Military Gear Store">
+      <span class="brand-mark">MGS</span>
+      <span>
+        <strong>Military Gear</strong>
+        <small>Петропавлівка</small>
+      </span>
+    </a>
+
+    <button class="menu-button" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+
+    <nav class="nav" aria-label="Головна навігація">
+      <a href="#catalog">Каталог</a>
+      <a href="#popular">Популярне</a>
+      <a href="#guide">Підбір</a>
+      <a href="#maps">Адреси</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+
+    <button class="language-toggle" type="button" aria-label="Switch language" aria-pressed="false">EN</button>
+
+    <a class="header-cta" href="tel:+380956412233">Подзвонити</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Головний екран магазину">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Тактичне спорядження / самовивіз</p>
+        <h1>Military Gear Store</h1>
+        <p class="hero-line">Одяг, рюкзаки, взуття, підсумки, ліхтарі та аксесуари в Петропавлівці. Наявність і розміри уточнюйте напряму в Telegram.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer">Замовити в Telegram</a>
+          <a class="secondary-btn" href="#maps">Прокласти маршрут</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel reveal" aria-label="Швидка інформація">
+        <div>
+          <span>Сьогодні</span>
+          <strong>8:00-18:00</strong>
+        </div>
+        <div>
+          <span>Формат</span>
+          <strong>Самовивіз</strong>
+        </div>
+        <div>
+          <span>Зв'язок</span>
+          <strong>Telegram / телефон</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="shop-bar" aria-label="Швидкі дії">
+      <a href="#popular">Дивитися товари</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%9C%D0%B8%D1%80%D1%83%20111%D0%B0%2C%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D1%96%D0%B2%D0%BA%D0%B0%2C%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0" target="_blank" rel="noopener noreferrer">Маршрут Google Maps</a>
+      <a href="tel:+380956412233">+38 (095) 641 22 33</a>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="section-heading">
+        <p class="eyebrow">Каталог</p>
+        <h2>Категорії спорядження</h2>
+        <p>Клік по категорії фільтрує товари нижче. Для точної ціни, кольору та наявності краще одразу написати в Telegram.</p>
+      </div>
+
+      <div class="category-grid" aria-label="Категорії товарів">
+        <button class="category-tile active" type="button" data-filter="all">
+          <img src="assets/category-accessories.jpg" alt="Тактичні аксесуари" />
+          <span>Все</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="backpacks">
+          <img src="assets/category-backpacks.jpg" alt="Тактичні рюкзаки" />
+          <span>Рюкзаки</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="clothing">
+          <img src="assets/category-clothing.jpg" alt="Тактичний одяг" />
+          <span>Одяг</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="boots">
+          <img src="assets/category-boots.jpg" alt="Тактичне взуття" />
+          <span>Взуття</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="lights">
+          <img src="assets/category-lights.jpg" alt="Ліхтарі та електроніка" />
+          <span>Ліхтарі</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="belts">
+          <img src="assets/category-belts.jpg" alt="Підсумки та ремені" />
+          <span>Підсумки</span>
+        </button>
+        <button class="category-tile" type="button" data-filter="patches">
+          <img src="assets/category-patches.jpg" alt="Патчі та шеврони" />
+          <span>Патчі</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section product-section" id="popular">
+      <div class="section-heading compact">
+        <p class="eyebrow">Вітрина</p>
+        <h2>Популярне зараз</h2>
+        <p>Це демонстраційна вітрина для реального магазину. Ціни можна замінити на актуальні або залишити формат “уточнити”.</p>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="backpacks">
+          <img src="assets/category-backpacks.jpg" alt="Тактичний рюкзак 35 літрів" />
+          <div class="product-info">
+            <p class="product-tag">Рюкзаки</p>
+            <h3>Рюкзак тактичний 35L</h3>
+            <p>Для щоденного носіння, польових задач і спорядження.</p>
+            <div class="product-bottom">
+              <strong>Уточнити ціну</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Рюкзак тактичний 35L">Запитати</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="boots">
+          <img src="assets/category-boots.jpg" alt="Тактичні черевики" />
+          <div class="product-info">
+            <p class="product-tag">Взуття</p>
+            <h3>Тактичні черевики</h3>
+            <p>Міцна підошва, щоденне використання, різні розміри.</p>
+            <div class="product-bottom">
+              <strong>В наявності</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Тактичні черевики">Запитати</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="clothing">
+          <img src="assets/category-clothing.jpg" alt="Тактичний одяг" />
+          <div class="product-info">
+            <p class="product-tag">Одяг</p>
+            <h3>Тактичний одяг</h3>
+            <p>Куртки, штани, футболки та базові комплекти під сезон.</p>
+            <div class="product-bottom">
+              <strong>Розміри уточнити</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Тактичний одяг">Запитати</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="lights">
+          <img src="assets/category-lights.jpg" alt="Тактичний ліхтар" />
+          <div class="product-info">
+            <p class="product-tag">Ліхтарі</p>
+            <h3>Ліхтар тактичний</h3>
+            <p>Для авто, дому, роботи, польових умов і аварійного набору.</p>
+            <div class="product-bottom">
+              <strong>Хіт запитів</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Ліхтар тактичний">Запитати</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="belts">
+          <img src="assets/category-belts.jpg" alt="Підсумки та ремені" />
+          <div class="product-info">
+            <p class="product-tag">Підсумки</p>
+            <h3>Ремені та підсумки</h3>
+            <p>Модульне розміщення спорядження, зручний доступ до речей.</p>
+            <div class="product-bottom">
+              <strong>Комплектація різна</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Ремені та підсумки">Запитати</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="patches">
+          <img src="assets/category-patches.jpg" alt="Патчі та шеврони" />
+          <div class="product-info">
+            <p class="product-tag">Патчі</p>
+            <h3>Патчі та шеврони</h3>
+            <p>Велкро-патчі, символіка, подарункові варіанти.</p>
+            <div class="product-bottom">
+              <strong>Нові надходження</strong>
+              <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer" data-product="Патчі та шеврони">Запитати</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide" id="guide">
+      <div class="guide-copy">
+        <p class="eyebrow">Підбір</p>
+        <h2>Не знаєте, що вибрати?</h2>
+        <p>Опишіть задачу: для роботи, дороги, подарунка, щоденного носіння або польових умов. Ми підкажемо, що є в наявності й що краще підійде.</p>
+        <a class="primary-btn" href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer">Отримати консультацію</a>
+      </div>
+      <div class="guide-list" aria-label="Сценарії підбору">
+        <div><strong>01</strong><span>Рюкзак + організація речей</span></div>
+        <div><strong>02</strong><span>Взуття для щоденного носіння</span></div>
+        <div><strong>03</strong><span>Ліхтар, батареї, дрібні аксесуари</span></div>
+        <div><strong>04</strong><span>Подарунок: патчі, ремені, аксесуари</span></div>
+      </div>
+    </section>
+
+    <section class="locations" id="maps">
+      <div class="map-visual">
+        <img src="assets/map-placeholder.jpg" alt="Мапа розташування магазину" />
+      </div>
+      <div class="location-copy">
+        <p class="eyebrow">Google Maps</p>
+        <h2>Знайдіть магазин на карті</h2>
+        <p>Виберіть адресу і відкрийте маршрут у Google Maps. Це головна дія для клієнтів, які хочуть приїхати й забрати товар.</p>
+
+        <div class="location-list">
+          <article>
+            <h3>Миру 111а</h3>
+            <p>смт. Петропавлівка, вул. Миру, 111а<br />(Магазин Їжа_ок)</p>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%9C%D0%B8%D1%80%D1%83%20111%D0%B0%2C%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D1%96%D0%B2%D0%BA%D0%B0%2C%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0" target="_blank" rel="noopener noreferrer">Прокласти маршрут</a>
+          </article>
+          <article>
+            <h3>Соборна 60</h3>
+            <p>смт. Петропавлівка, вул. Соборна, 60</p>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=%D0%A1%D0%BE%D0%B1%D0%BE%D1%80%D0%BD%D0%B0%2060%2C%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D1%96%D0%B2%D0%BA%D0%B0%2C%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0" target="_blank" rel="noopener noreferrer">Прокласти маршрут</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contacts">
+      <div>
+        <p class="eyebrow">Контакти</p>
+        <h2>Напишіть або приїжджайте</h2>
+      </div>
+      <div class="contact-actions">
+        <a href="tel:+380956412233">+38 (095) 641 22 33</a>
+        <a href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <span>Пн-Нд / 8:00-18:00</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Military Gear Store. Тактичне спорядження в Петропавлівці.</p>
+    <a href="#top">Вгору</a>
+  </footer>
+
+  <a class="mobile-order" href="https://t.me/+O9yUyuvTMjMxYTI8" target="_blank" rel="noopener noreferrer">Замовити в Telegram</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
